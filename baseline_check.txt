@@ -1,0 +1,24 @@
+Sphere: baseline code 3.83e+01
+    random nb, vector delta, per-individual update (= baseline spec)  4.30e+01
+    random nb, vector delta, per-dimension update                     4.57e+00
+    random nb, scalar delta, per-individual update                    3.16e-05
+    random nb, scalar delta, per-dimension update (= merged AMO)      1.34e-16
+    mean of neighbours, scalar delta, per-dimension update            2.30e-14
+Rastrigin: baseline code 3.12e+02
+    random nb, vector delta, per-individual update (= baseline spec)  2.90e+02
+    random nb, vector delta, per-dimension update                     1.24e+02
+    random nb, scalar delta, per-individual update                    3.00e+01
+    random nb, scalar delta, per-dimension update (= merged AMO)      2.02e+01
+    mean of neighbours, scalar delta, per-dimension update            6.12e+01
+Ackley: baseline code 2.00e+01
+    random nb, vector delta, per-individual update (= baseline spec)  2.00e+01
+    random nb, vector delta, per-dimension update                     1.99e+01
+    random nb, scalar delta, per-individual update                    4.02e+00
+    random nb, scalar delta, per-dimension update (= merged AMO)      1.69e-07
+    mean of neighbours, scalar delta, per-dimension update            2.65e+00
+Griewank: baseline code 1.32e+02
+    random nb, vector delta, per-individual update (= baseline spec)  1.49e+02
+    random nb, vector delta, per-dimension update                     1.67e+01
+    random nb, scalar delta, per-individual update                    4.95e-02
+    random nb, scalar delta, per-dimension update (= merged AMO)      7.40e-03
+    mean of neighbours, scalar delta, per-dimension update            3.81e-02
