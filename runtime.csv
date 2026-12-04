@@ -1,0 +1,13 @@
+algorithm,mean_seconds_per_run_30000FEs
+AMO,0.0996
+AMO-fixed,0.1086
+AMO-rand,0.1093
+AMO-time,0.1015
+AN-AMO,0.1029
+AN-AMO-T,0.1032
+AN-AMO-inv,0.1033
+AN-AMO-S,0.1193
+PSO,0.0707
+DE,0.1047
+GWO,0.0945
+WOA,0.0953

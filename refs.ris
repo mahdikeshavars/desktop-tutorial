@@ -1,0 +1,414 @@
+TY  - JOUR
+AU  - Wolpert, David H.
+AU  - Macready, William G.
+TI  - No free lunch theorems for optimization
+JO  - IEEE Transactions on Evolutionary Computation
+PY  - 1997
+VL  - 1
+IS  - 1
+SP  - 67
+EP  - 82
+ER  - 
+
+TY  - JOUR
+AU  - Sörensen, Kenneth
+TI  - Metaheuristics—the metaphor exposed
+JO  - International Transactions in Operational Research
+PY  - 2015
+VL  - 22
+IS  - 1
+SP  - 3
+EP  - 18
+ER  - 
+
+TY  - JOUR
+AU  - Li, Xiangtao
+AU  - Zhang, Jie
+AU  - Yin, Minghao
+TI  - Animal migration optimization: an optimization algorithm inspired by animal migration behavior
+JO  - Neural Computing and Applications
+PY  - 2014
+VL  - 24
+IS  - 7-8
+SP  - 1867
+EP  - 1877
+DO  - 10.1007/s00521-013-1433-8
+ER  - 
+
+TY  - CONF
+AU  - Kennedy, James
+AU  - Eberhart, Russell
+TI  - Particle swarm optimization
+T2  - Proceedings of the IEEE International Conference on Neural Networks
+PY  - 1995
+SP  - 1942
+EP  - 1948
+ER  - 
+
+TY  - JOUR
+AU  - Mirjalili, Seyedali
+AU  - Mirjalili, Seyed Mohammad
+AU  - Lewis, Andrew
+TI  - Grey wolf optimizer
+JO  - Advances in Engineering Software
+PY  - 2014
+VL  - 69
+SP  - 46
+EP  - 61
+ER  - 
+
+TY  - JOUR
+AU  - Mirjalili, Seyedali
+AU  - Lewis, Andrew
+TI  - The whale optimization algorithm
+JO  - Advances in Engineering Software
+PY  - 2016
+VL  - 95
+SP  - 51
+EP  - 67
+ER  - 
+
+TY  - JOUR
+AU  - Yao, Xin
+AU  - Liu, Yong
+AU  - Lin, Guangming
+TI  - Evolutionary programming made faster
+JO  - IEEE Transactions on Evolutionary Computation
+PY  - 1999
+VL  - 3
+IS  - 2
+SP  - 82
+EP  - 102
+ER  - 
+
+TY  - JOUR
+AU  - Derrac, Joaquín
+AU  - García, Salvador
+AU  - Molina, Daniel
+AU  - Herrera, Francisco
+TI  - A practical tutorial on the use of nonparametric statistical tests as a methodology for comparing evolutionary and swarm intelligence algorithms
+JO  - Swarm and Evolutionary Computation
+PY  - 2011
+VL  - 1
+IS  - 1
+SP  - 3
+EP  - 18
+ER  - 
+
+TY  - JOUR
+AU  - Cao, Yi
+AU  - Li, Xiangtao
+AU  - Wang, Jianan
+TI  - Opposition-based animal migration optimization
+JO  - Mathematical Problems in Engineering
+PY  - 2013
+VL  - 2013
+SP  - 1
+EP  - 7
+DO  - 10.1155/2013/308250
+ER  - 
+
+TY  - JOUR
+AU  - Ma, Mingzhi
+AU  - Luo, Qifang
+AU  - Zhou, Yongquan
+AU  - Chen, Xin
+AU  - Li, Liangliang
+TI  - An improved animal migration optimization algorithm for clustering analysis
+JO  - Discrete Dynamics in Nature and Society
+PY  - 2015
+VL  - 2015
+SP  - 194792
+DO  - 10.1155/2015/194792
+ER  - 
+
+TY  - JOUR
+AU  - Luo, Qifang
+AU  - Ma, Mingzhi
+AU  - Zhou, Yongquan
+TI  - A novel animal migration algorithm for global numerical optimization
+JO  - Computer Science and Information Systems
+PY  - 2016
+DO  - 10.2298/CSIS141229041L
+N1  - TO COMPLETE: volume and pages
+ER  - 
+
+TY  - JOUR
+AU  - Hou, Lei
+AU  - Gao, Jian
+AU  - Chen, Rong
+TI  - An information entropy-based animal migration optimization algorithm for data clustering
+JO  - Entropy
+PY  - 2016
+VL  - 18
+IS  - 5
+SP  - 185
+DO  - 10.3390/e18050185
+ER  - 
+
+TY  - CONF
+AU  - TO COMPLETE (see IEEE page)
+TI  - Levy flight based animal migration optimization algorithm
+T2  - IEEE conference (ICRAIE 2016)
+PY  - 2016
+DO  - 10.1109/ICRAIE.2016.7939570
+N1  - TO COMPLETE: authors and proceedings details
+ER  - 
+
+TY  - JOUR
+AU  - Gülcü, Şaban
+TI  - An improved animal migration optimization algorithm to train the feed-forward artificial neural networks
+JO  - Arabian Journal for Science and Engineering
+PY  - 2022
+VL  - 47
+SP  - 9557
+EP  - 9581
+DO  - 10.1007/s13369-021-06286-z
+ER  - 
+
+TY  - JOUR
+AU  - Ülker, E. D.
+AU  - Ülker, S.
+TI  - Antenna design using animal migration optimisation algorithm
+JO  - The Journal of Engineering
+PY  - 2016
+DO  - 10.1049/joe.2016.0123
+N1  - TO COMPLETE: issue and article number
+ER  - 
+
+TY  - JOUR
+AU  - Ülker, Ezgi
+TI  - An elitist approach for solving the traveling salesman problem using an animal migration optimization algorithm
+JO  - Turkish Journal of Electrical Engineering and Computer Sciences
+PY  - 2018
+VL  - 26
+IS  - 1
+SP  - 605
+EP  - 617
+DO  - 10.3906/elk-1705-61
+ER  - 
+
+TY  - JOUR
+AU  - Son, Le Hoang
+AU  - et al.
+TI  - ARM-AMO: an efficient association rule mining algorithm based on animal migration optimization
+JO  - Knowledge-Based Systems
+PY  - 2018
+DO  - 10.1016/j.knosys.2018.04.038
+N1  - TO COMPLETE: full author list, volume, pages
+ER  - 
+
+TY  - JOUR
+AU  - Dash, Stita Pragnya
+AU  - Subhashini, K. R.
+AU  - Chinta, Pridvi
+TI  - Development of a boundary assigned animal migration optimization algorithm and its application to optimal power flow study
+JO  - Expert Systems with Applications
+PY  - 2022
+DO  - 10.1016/j.eswa.2022.116776
+N1  - TO COMPLETE: volume and pages
+ER  - 
+
+TY  - JOUR
+AU  - Rai, Riya
+AU  - Kushwah, Virendra Singh
+TI  - Animal migration optimization: a survey
+JO  - TO COMPLETE
+UR  - https://ijcseonline.org/index.php/j/article/view/1283
+N1  - TO COMPLETE: year, volume, pages
+ER  - 
+
+TY  - JOUR
+AU  - Dragoi, Elena Niculina
+AU  - Dafinescu, Vlad
+TI  - Review of metaheuristics inspired from the animal kingdom
+JO  - Mathematics
+PY  - 2021
+VL  - 9
+IS  - 18
+SP  - 2335
+DO  - 10.3390/math9182335
+ER  - 
+
+TY  - JOUR
+AU  - Rajwar, Kanchan
+AU  - Deep, Kusum
+AU  - Das, Swagatam
+TI  - An exhaustive review of the metaheuristic algorithms for search and optimization: taxonomy, applications, and open challenges
+JO  - Artificial Intelligence Review
+PY  - 2023
+DO  - 10.1007/s10462-023-10470-y
+N1  - TO COMPLETE: volume and pages
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Jing
+AU  - et al.
+TI  - A survey, taxonomy and progress evaluation of three decades of swarm optimisation
+JO  - Artificial Intelligence Review
+PY  - 2022
+DO  - 10.1007/s10462-021-10095-z
+N1  - TO COMPLETE: full author list, volume, pages
+ER  - 
+
+TY  - JOUR
+AU  - Storn, Rainer
+AU  - Price, Kenneth
+TI  - Differential evolution—a simple and efficient heuristic for global optimization over continuous spaces
+JO  - Journal of Global Optimization
+PY  - 1997
+VL  - 11
+IS  - 4
+SP  - 341
+EP  - 359
+ER  - 
+
+TY  - JOUR
+AU  - Eiben, Ágoston E.
+AU  - Hinterding, Robert
+AU  - Michalewicz, Zbigniew
+TI  - Parameter control in evolutionary algorithms
+JO  - IEEE Transactions on Evolutionary Computation
+PY  - 1999
+VL  - 3
+IS  - 2
+SP  - 124
+EP  - 141
+ER  - 
+
+TY  - JOUR
+AU  - Brest, Janez
+AU  - Greiner, Sašo
+AU  - Bošković, Borko
+AU  - Mernik, Marjan
+AU  - Žumer, Viljem
+TI  - Self-adapting control parameters in differential evolution: a comparative study on numerical benchmark problems
+JO  - IEEE Transactions on Evolutionary Computation
+PY  - 2006
+VL  - 10
+IS  - 6
+SP  - 646
+EP  - 657
+ER  - 
+
+TY  - JOUR
+AU  - Qin, A. Kai
+AU  - Huang, Vicky Ling
+AU  - Suganthan, Ponnuthurai N.
+TI  - Differential evolution algorithm with strategy adaptation for global numerical optimization
+JO  - IEEE Transactions on Evolutionary Computation
+PY  - 2009
+VL  - 13
+IS  - 2
+SP  - 398
+EP  - 417
+ER  - 
+
+TY  - CONF
+AU  - Kennedy, James
+AU  - Mendes, Rui
+TI  - Population structure and particle swarm performance
+T2  - Proceedings of the 2002 Congress on Evolutionary Computation
+PY  - 2002
+SP  - 1671
+EP  - 1676
+ER  - 
+
+TY  - CONF
+AU  - Tanabe, Ryoji
+AU  - Fukunaga, Alex
+TI  - Success-history based parameter adaptation for differential evolution
+T2  - Proceedings of the 2013 IEEE Congress on Evolutionary Computation
+PY  - 2013
+SP  - 71
+EP  - 78
+ER  - 
+
+TY  - JOUR
+AU  - García, Salvador
+AU  - Fernández, Alberto
+AU  - Luengo, Julián
+AU  - Herrera, Francisco
+TI  - Advanced nonparametric tests for multiple comparisons in the design of experiments in computational intelligence and data mining: experimental analysis of power
+JO  - Information Sciences
+PY  - 2010
+VL  - 180
+IS  - 10
+SP  - 2044
+EP  - 2064
+ER  - 
+
+TY  - JOUR
+AU  - Heidari, Ali Asghar
+AU  - Mirjalili, Seyedali
+AU  - Faris, Hossam
+AU  - Aljarah, Ibrahim
+AU  - Mafarja, Majdi
+AU  - Chen, Huiling
+TI  - Harris hawks optimization: algorithm and applications
+JO  - Future Generation Computer Systems
+PY  - 2019
+VL  - 97
+SP  - 849
+EP  - 872
+ER  - 
+
+TY  - JOUR
+AU  - Li, Shimin
+AU  - Chen, Huiling
+AU  - Wang, Mingjing
+AU  - Heidari, Ali Asghar
+AU  - Mirjalili, Seyedali
+TI  - Slime mould algorithm: a new method for stochastic optimization
+JO  - Future Generation Computer Systems
+PY  - 2020
+VL  - 111
+SP  - 300
+EP  - 323
+ER  - 
+
+TY  - JOUR
+AU  - Sandgren, Eric
+TI  - Nonlinear integer and discrete programming in mechanical design optimization
+JO  - Journal of Mechanical Design
+PY  - 1990
+VL  - 112
+IS  - 2
+SP  - 223
+EP  - 229
+ER  - 
+
+TY  - JOUR
+AU  - Coello Coello, Carlos A.
+TI  - Theoretical and numerical constraint-handling techniques used with evolutionary algorithms: a survey of the state of the art
+JO  - Computer Methods in Applied Mechanics and Engineering
+PY  - 2002
+VL  - 191
+IS  - 11-12
+SP  - 1245
+EP  - 1287
+ER  - 
+
+TY  - JOUR
+AU  - Das, Swagatam
+AU  - Suganthan, Ponnuthurai N.
+TI  - Differential evolution: a survey of the state-of-the-art
+JO  - IEEE Transactions on Evolutionary Computation
+PY  - 2011
+VL  - 15
+IS  - 1
+SP  - 4
+EP  - 31
+ER  - 
+
+TY  - JOUR
+AU  - Črepinšek, Matej
+AU  - Liu, Shih-Hsi
+AU  - Mernik, Marjan
+TI  - Exploration and exploitation in evolutionary algorithms: a survey
+JO  - ACM Computing Surveys
+PY  - 2013
+VL  - 45
+IS  - 3
+SP  - 35
+ER  - 

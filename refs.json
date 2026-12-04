@@ -1,0 +1,500 @@
+[
+ {
+  "key": "Wolpert1997",
+  "type": "article",
+  "authors": [
+   "Wolpert, David H.",
+   "Macready, William G."
+  ],
+  "title": "No free lunch theorems for optimization",
+  "journal": "IEEE Transactions on Evolutionary Computation",
+  "year": 1997,
+  "volume": "1",
+  "number": "1",
+  "pages": "67-82"
+ },
+ {
+  "key": "Sorensen2015",
+  "type": "article",
+  "authors": [
+   "Sörensen, Kenneth"
+  ],
+  "title": "Metaheuristics—the metaphor exposed",
+  "journal": "International Transactions in Operational Research",
+  "year": 2015,
+  "volume": "22",
+  "number": "1",
+  "pages": "3-18"
+ },
+ {
+  "key": "Li2014",
+  "type": "article",
+  "authors": [
+   "Li, Xiangtao",
+   "Zhang, Jie",
+   "Yin, Minghao"
+  ],
+  "title": "Animal migration optimization: an optimization algorithm inspired by animal migration behavior",
+  "journal": "Neural Computing and Applications",
+  "year": 2014,
+  "volume": "24",
+  "pages": "1867-1877",
+  "doi": "10.1007/s00521-013-1433-8",
+  "number": "7-8"
+ },
+ {
+  "key": "Kennedy1995",
+  "type": "inproceedings",
+  "authors": [
+   "Kennedy, James",
+   "Eberhart, Russell"
+  ],
+  "title": "Particle swarm optimization",
+  "journal": "Proceedings of the IEEE International Conference on Neural Networks",
+  "year": 1995,
+  "pages": "1942-1948"
+ },
+ {
+  "key": "Mirjalili2014",
+  "type": "article",
+  "authors": [
+   "Mirjalili, Seyedali",
+   "Mirjalili, Seyed Mohammad",
+   "Lewis, Andrew"
+  ],
+  "title": "Grey wolf optimizer",
+  "journal": "Advances in Engineering Software",
+  "year": 2014,
+  "volume": "69",
+  "pages": "46-61"
+ },
+ {
+  "key": "Mirjalili2016",
+  "type": "article",
+  "authors": [
+   "Mirjalili, Seyedali",
+   "Lewis, Andrew"
+  ],
+  "title": "The whale optimization algorithm",
+  "journal": "Advances in Engineering Software",
+  "year": 2016,
+  "volume": "95",
+  "pages": "51-67"
+ },
+ {
+  "key": "Yao1999",
+  "type": "article",
+  "authors": [
+   "Yao, Xin",
+   "Liu, Yong",
+   "Lin, Guangming"
+  ],
+  "title": "Evolutionary programming made faster",
+  "journal": "IEEE Transactions on Evolutionary Computation",
+  "year": 1999,
+  "volume": "3",
+  "number": "2",
+  "pages": "82-102"
+ },
+ {
+  "key": "Derrac2011",
+  "type": "article",
+  "authors": [
+   "Derrac, Joaquín",
+   "García, Salvador",
+   "Molina, Daniel",
+   "Herrera, Francisco"
+  ],
+  "title": "A practical tutorial on the use of nonparametric statistical tests as a methodology for comparing evolutionary and swarm intelligence algorithms",
+  "journal": "Swarm and Evolutionary Computation",
+  "year": 2011,
+  "volume": "1",
+  "number": "1",
+  "pages": "3-18"
+ },
+ {
+  "key": "Cao2013",
+  "type": "article",
+  "authors": [
+   "Cao, Yi",
+   "Li, Xiangtao",
+   "Wang, Jianan"
+  ],
+  "title": "Opposition-based animal migration optimization",
+  "journal": "Mathematical Problems in Engineering",
+  "year": 2013,
+  "doi": "10.1155/2013/308250",
+  "volume": "2013",
+  "pages": "1-7"
+ },
+ {
+  "key": "Ma2015",
+  "type": "article",
+  "authors": [
+   "Ma, Mingzhi",
+   "Luo, Qifang",
+   "Zhou, Yongquan",
+   "Chen, Xin",
+   "Li, Liangliang"
+  ],
+  "title": "An improved animal migration optimization algorithm for clustering analysis",
+  "journal": "Discrete Dynamics in Nature and Society",
+  "year": 2015,
+  "doi": "10.1155/2015/194792",
+  "volume": "2015",
+  "pages": "194792"
+ },
+ {
+  "key": "Luo2016",
+  "type": "article",
+  "authors": [
+   "Luo, Qifang",
+   "Ma, Mingzhi",
+   "Zhou, Yongquan"
+  ],
+  "title": "A novel animal migration algorithm for global numerical optimization",
+  "journal": "Computer Science and Information Systems",
+  "year": 2016,
+  "doi": "10.2298/CSIS141229041L",
+  "note": "TO COMPLETE: volume and pages"
+ },
+ {
+  "key": "Hou2016",
+  "type": "article",
+  "authors": [
+   "Hou, Lei",
+   "Gao, Jian",
+   "Chen, Rong"
+  ],
+  "title": "An information entropy-based animal migration optimization algorithm for data clustering",
+  "journal": "Entropy",
+  "year": 2016,
+  "volume": "18",
+  "number": "5",
+  "pages": "185",
+  "doi": "10.3390/e18050185"
+ },
+ {
+  "key": "LevyAMO2016",
+  "type": "inproceedings",
+  "authors": [
+   "TO COMPLETE (see IEEE page)"
+  ],
+  "title": "Levy flight based animal migration optimization algorithm",
+  "journal": "IEEE conference (ICRAIE 2016)",
+  "year": 2016,
+  "doi": "10.1109/ICRAIE.2016.7939570",
+  "note": "TO COMPLETE: authors and proceedings details"
+ },
+ {
+  "key": "Gulcu2022",
+  "type": "article",
+  "authors": [
+   "Gülcü, Şaban"
+  ],
+  "title": "An improved animal migration optimization algorithm to train the feed-forward artificial neural networks",
+  "journal": "Arabian Journal for Science and Engineering",
+  "year": 2022,
+  "volume": "47",
+  "pages": "9557-9581",
+  "doi": "10.1007/s13369-021-06286-z"
+ },
+ {
+  "key": "Ulker2016",
+  "type": "article",
+  "authors": [
+   "Ülker, E. D.",
+   "Ülker, S."
+  ],
+  "title": "Antenna design using animal migration optimisation algorithm",
+  "journal": "The Journal of Engineering",
+  "year": 2016,
+  "doi": "10.1049/joe.2016.0123",
+  "note": "TO COMPLETE: issue and article number"
+ },
+ {
+  "key": "Ulker2018",
+  "type": "article",
+  "authors": [
+   "Ülker, Ezgi"
+  ],
+  "title": "An elitist approach for solving the traveling salesman problem using an animal migration optimization algorithm",
+  "journal": "Turkish Journal of Electrical Engineering and Computer Sciences",
+  "year": 2018,
+  "doi": "10.3906/elk-1705-61",
+  "volume": "26",
+  "number": "1",
+  "pages": "605-617"
+ },
+ {
+  "key": "Son2018",
+  "type": "article",
+  "authors": [
+   "Son, Le Hoang",
+   "et al."
+  ],
+  "title": "ARM-AMO: an efficient association rule mining algorithm based on animal migration optimization",
+  "journal": "Knowledge-Based Systems",
+  "year": 2018,
+  "doi": "10.1016/j.knosys.2018.04.038",
+  "note": "TO COMPLETE: full author list, volume, pages"
+ },
+ {
+  "key": "Dash2022",
+  "type": "article",
+  "authors": [
+   "Dash, Stita Pragnya",
+   "Subhashini, K. R.",
+   "Chinta, Pridvi"
+  ],
+  "title": "Development of a boundary assigned animal migration optimization algorithm and its application to optimal power flow study",
+  "journal": "Expert Systems with Applications",
+  "year": 2022,
+  "doi": "10.1016/j.eswa.2022.116776",
+  "note": "TO COMPLETE: volume and pages"
+ },
+ {
+  "key": "Rai2024",
+  "type": "article",
+  "authors": [
+   "Rai, Riya",
+   "Kushwah, Virendra Singh"
+  ],
+  "title": "Animal migration optimization: a survey",
+  "journal": "TO COMPLETE",
+  "year": null,
+  "url": "https://ijcseonline.org/index.php/j/article/view/1283",
+  "note": "TO COMPLETE: year, volume, pages"
+ },
+ {
+  "key": "Dragoi2021",
+  "type": "article",
+  "authors": [
+   "Dragoi, Elena Niculina",
+   "Dafinescu, Vlad"
+  ],
+  "title": "Review of metaheuristics inspired from the animal kingdom",
+  "journal": "Mathematics",
+  "year": 2021,
+  "volume": "9",
+  "number": "18",
+  "pages": "2335",
+  "doi": "10.3390/math9182335"
+ },
+ {
+  "key": "Rajwar2023",
+  "type": "article",
+  "authors": [
+   "Rajwar, Kanchan",
+   "Deep, Kusum",
+   "Das, Swagatam"
+  ],
+  "title": "An exhaustive review of the metaheuristic algorithms for search and optimization: taxonomy, applications, and open challenges",
+  "journal": "Artificial Intelligence Review",
+  "year": 2023,
+  "doi": "10.1007/s10462-023-10470-y",
+  "note": "TO COMPLETE: volume and pages"
+ },
+ {
+  "key": "Liu2022",
+  "type": "article",
+  "authors": [
+   "Liu, Jing",
+   "et al."
+  ],
+  "title": "A survey, taxonomy and progress evaluation of three decades of swarm optimisation",
+  "journal": "Artificial Intelligence Review",
+  "year": 2022,
+  "doi": "10.1007/s10462-021-10095-z",
+  "note": "TO COMPLETE: full author list, volume, pages"
+ },
+ {
+  "key": "Storn1997",
+  "type": "article",
+  "authors": [
+   "Storn, Rainer",
+   "Price, Kenneth"
+  ],
+  "title": "Differential evolution—a simple and efficient heuristic for global optimization over continuous spaces",
+  "journal": "Journal of Global Optimization",
+  "year": 1997,
+  "volume": "11",
+  "number": "4",
+  "pages": "341-359"
+ },
+ {
+  "key": "Eiben1999",
+  "type": "article",
+  "authors": [
+   "Eiben, Ágoston E.",
+   "Hinterding, Robert",
+   "Michalewicz, Zbigniew"
+  ],
+  "title": "Parameter control in evolutionary algorithms",
+  "journal": "IEEE Transactions on Evolutionary Computation",
+  "year": 1999,
+  "volume": "3",
+  "number": "2",
+  "pages": "124-141"
+ },
+ {
+  "key": "Brest2006",
+  "type": "article",
+  "authors": [
+   "Brest, Janez",
+   "Greiner, Sašo",
+   "Bošković, Borko",
+   "Mernik, Marjan",
+   "Žumer, Viljem"
+  ],
+  "title": "Self-adapting control parameters in differential evolution: a comparative study on numerical benchmark problems",
+  "journal": "IEEE Transactions on Evolutionary Computation",
+  "year": 2006,
+  "volume": "10",
+  "number": "6",
+  "pages": "646-657"
+ },
+ {
+  "key": "Qin2009",
+  "type": "article",
+  "authors": [
+   "Qin, A. Kai",
+   "Huang, Vicky Ling",
+   "Suganthan, Ponnuthurai N."
+  ],
+  "title": "Differential evolution algorithm with strategy adaptation for global numerical optimization",
+  "journal": "IEEE Transactions on Evolutionary Computation",
+  "year": 2009,
+  "volume": "13",
+  "number": "2",
+  "pages": "398-417"
+ },
+ {
+  "key": "Kennedy2002",
+  "type": "inproceedings",
+  "authors": [
+   "Kennedy, James",
+   "Mendes, Rui"
+  ],
+  "title": "Population structure and particle swarm performance",
+  "journal": "Proceedings of the 2002 Congress on Evolutionary Computation",
+  "year": 2002,
+  "pages": "1671-1676"
+ },
+ {
+  "key": "Tanabe2013",
+  "type": "inproceedings",
+  "authors": [
+   "Tanabe, Ryoji",
+   "Fukunaga, Alex"
+  ],
+  "title": "Success-history based parameter adaptation for differential evolution",
+  "journal": "Proceedings of the 2013 IEEE Congress on Evolutionary Computation",
+  "year": 2013,
+  "pages": "71-78"
+ },
+ {
+  "key": "Garcia2010",
+  "type": "article",
+  "authors": [
+   "García, Salvador",
+   "Fernández, Alberto",
+   "Luengo, Julián",
+   "Herrera, Francisco"
+  ],
+  "title": "Advanced nonparametric tests for multiple comparisons in the design of experiments in computational intelligence and data mining: experimental analysis of power",
+  "journal": "Information Sciences",
+  "year": 2010,
+  "volume": "180",
+  "number": "10",
+  "pages": "2044-2064"
+ },
+ {
+  "key": "Heidari2019",
+  "type": "article",
+  "authors": [
+   "Heidari, Ali Asghar",
+   "Mirjalili, Seyedali",
+   "Faris, Hossam",
+   "Aljarah, Ibrahim",
+   "Mafarja, Majdi",
+   "Chen, Huiling"
+  ],
+  "title": "Harris hawks optimization: algorithm and applications",
+  "journal": "Future Generation Computer Systems",
+  "year": 2019,
+  "volume": "97",
+  "pages": "849-872"
+ },
+ {
+  "key": "Li2020",
+  "type": "article",
+  "authors": [
+   "Li, Shimin",
+   "Chen, Huiling",
+   "Wang, Mingjing",
+   "Heidari, Ali Asghar",
+   "Mirjalili, Seyedali"
+  ],
+  "title": "Slime mould algorithm: a new method for stochastic optimization",
+  "journal": "Future Generation Computer Systems",
+  "year": 2020,
+  "volume": "111",
+  "pages": "300-323"
+ },
+ {
+  "key": "Sandgren1990",
+  "type": "article",
+  "authors": [
+   "Sandgren, Eric"
+  ],
+  "title": "Nonlinear integer and discrete programming in mechanical design optimization",
+  "journal": "Journal of Mechanical Design",
+  "year": 1990,
+  "volume": "112",
+  "number": "2",
+  "pages": "223-229"
+ },
+ {
+  "key": "Coello2002",
+  "type": "article",
+  "authors": [
+   "Coello Coello, Carlos A."
+  ],
+  "title": "Theoretical and numerical constraint-handling techniques used with evolutionary algorithms: a survey of the state of the art",
+  "journal": "Computer Methods in Applied Mechanics and Engineering",
+  "year": 2002,
+  "volume": "191",
+  "number": "11-12",
+  "pages": "1245-1287"
+ },
+ {
+  "key": "Das2011",
+  "type": "article",
+  "authors": [
+   "Das, Swagatam",
+   "Suganthan, Ponnuthurai N."
+  ],
+  "title": "Differential evolution: a survey of the state-of-the-art",
+  "journal": "IEEE Transactions on Evolutionary Computation",
+  "year": 2011,
+  "volume": "15",
+  "number": "1",
+  "pages": "4-31"
+ },
+ {
+  "key": "Crepinsek2013",
+  "type": "article",
+  "authors": [
+   "Črepinšek, Matej",
+   "Liu, Shih-Hsi",
+   "Mernik, Marjan"
+  ],
+  "title": "Exploration and exploitation in evolutionary algorithms: a survey",
+  "journal": "ACM Computing Surveys",
+  "year": 2013,
+  "volume": "45",
+  "number": "3",
+  "pages": "35"
+ }
+]

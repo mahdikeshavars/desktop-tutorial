@@ -1,70 +1,47 @@
-# Adaptive Neighbourhood for Animal Migration Optimization (AN-AMO)
+# Adaptive Neighbourhood Control for Animal Migration Optimization (AN-AMO-S)
 
 Course project, Artificial Intelligence (metaheuristic algorithms) — Mehdi Keshavarz.
 
-This repository studies whether a **per-individual adaptive neighbourhood radius** improves
-Animal Migration Optimization (AMO, Li, Zhang & Yin, *Neural Computing and Applications*, 2014)
-on the 13 classical scalable benchmark functions F1–F13 (D = 30).
+Does a **per-individual, success-based neighbourhood radius** improve Animal Migration Optimization
+(AMO, Li, Zhang & Yin, 2014)? The proposed **AN-AMO-S** uses a success counter with threshold `theta`
+(the radius may shrink only after `theta` successes), grows the radius after a failure, and resets all radii
+to `r_max` after `patience` iterations without improvement of the best solution.
 
-## Main finding (negative result)
+## Main findings (see `paper/AN-AMO-paper.docx`)
 
-The success-based adaptive neighbourhood (AN-AMO) gives **no consistent improvement** over the original AMO:
-vs AMO it is better on 5 functions, worse on 4 and equivalent on 4 (Wilcoxon rank-sum, alpha = 0.05);
-the Friedman test over the five AMO variants is not significant (chi2 = 4.55, p = 0.336).
-GWO obtained the best overall rank. Details, tables and discussion: `paper/AN-AMO-paper.docx`.
+- No uniform improvement over AMO: adaptive control helps on part of the problems and is statistically
+  indistinguishable elsewhere (Wilcoxon rank-sum with Holm correction, Vargha-Delaney A12, Friedman + Holm post-hoc).
+- Controlled ablation: AMO (r = 2), AMO-fixed (r = 4), AMO-rand (random radius), AN-AMO-S, plus four earlier rules.
+- Feasibility rate, parameter sensitivity (r_max, r_0, theta, patience), complexity and run time are reported.
+- Implementation finding: an independent Gaussian step per coordinate in AMO's migration phase
+  (`src/amo_baseline.py`) prevents convergence in 30 dimensions; one scalar step per individual works
+  (`results/baseline_check.txt`). Check against the original paper.
 
-| Method | Mean rank (13 functions) |
-|---|---|
-| GWO | 1.92 |
-| AMO | 2.77 |
-| WOA | 3.15 |
-| AN-AMO | 3.15 |
-| PSO | 4.00 |
+## Problems and protocol
 
-Friedman test over these five methods: chi2 = 11.75, p = 0.019.
-
-### Implementation finding about AMO
-
-`src/amo_baseline.py` (the author's step-2 baseline) draws an independent Gaussian step per coordinate in the
-migration phase; in 30 dimensions this almost never produces an improvement, and AMO barely converges
-(Sphere about 40 after 500 iterations). One scalar step per individual and a per-coordinate population update
-(used in `src/algorithms.py`) reach about 1e-16. See `results/baseline_check.txt` (`experiments/verify_baseline.py`).
-Whether this matches the original paper must still be checked against Li et al. (2014).
-
-## Variants
-
-| Name | Neighbourhood radius rule |
-|---|---|
-| `AMO` (`base`) | fixed ring radius r = 2 (original, 5 candidates) |
-| `AMO-time` (`time`) | r(t) = round(r_max (1 - FEs/MaxFEs)^2) |
-| `AN-AMO` (`an`) | success -> r-1, failure -> r+1 (pre-specified proposal) |
-| `AN-AMO-T` (`an_time`) | `AN-AMO` capped by the time schedule |
-| `AN-AMO-inv` (`an_inv`) | success -> r+1, failure -> r-1 (added later, post-hoc) |
-
-All four adaptive rules that were tried are reported; none was tuned and no correction for
-multiple comparisons was applied.
-
-## Experimental setup
-
-- Functions F1–F13 (Yao et al., 1999), D = 30; population N = 30; 30,000 function evaluations.
-- Exact FE counting; 30 independent runs, seeds 1000–1029.
-- Baselines: PSO, GWO, WOA (own implementations), original AMO.
-- Tests: Wilcoxon rank-sum (alpha = 0.05), Friedman mean ranks.
+- 26 classical/engineering problems: F1-F13 (D = 30), F14-F23 (fixed dimension), E1-E3 (spring, pressure vessel, welded beam),
+  30,000 function evaluations, N = 30, 30 independent runs (seeds 1000-1029).
+- CEC-style shifted/rotated suite **built for this study** (`src/benchmarks_rs.py`): RS1, RS3, RS4, RS6, RS8 in D = 10, 30
+  and RS1, RS4, RS8 in D = 50, MaxFEs = 10,000 x D. **These are not the official CEC functions.**
+  `experiments/run_cec_opfunu.py` runs the official suites with the `opfunu` package; it could not be executed
+  where this repository was prepared (no network / data files) and is untested.
 
 ## Repository structure
 
 ```
-src/amo_baseline.py      the author's step-2 baseline (kept unchanged)
-src/amo_flex.py          vectorised AMO with switchable choices (used for the verification)
-src/benchmarks.py        benchmark functions F1-F13
-src/algorithms.py        AMO variants, PSO, GWO, WOA (equal-FE budget)
-experiments/run.py       main experiment (8 algorithms x 13 functions x 30 runs, ~6 min on 1 CPU)
-experiments/analyze.py   tables (CSV), statistical tests, plots
-experiments/verify_baseline.py  baseline vs re-implementation and implementation-choice diagnosis
-experiments/make_doc_data.py    table data for the paper script
-results/                 raw.pkl, table_main.csv, table_ablation.csv, convergence.png, boxplot.png, baseline_check.txt
-paper/                   AN-AMO-paper.docx and the script that generated it
-docs/                    literature review file (15 Google Scholar articles, step 1)
+src/amo_baseline.py        the author's step-2 baseline (unchanged)
+src/amo_flex.py            vectorised AMO with switchable choices (verification)
+src/benchmarks.py          F1-F23 and E1-E3 (constraint-aware)
+src/benchmarks_rs.py       CEC-style shifted/rotated functions (own shift/rotation data)
+src/algorithms.py          AMO variants incl. AN-AMO-S, PSO, DE, GWO, WOA
+experiments/run.py         classical + engineering experiments (merges into results/raw.pkl)
+experiments/run_rs.py      CEC-style suite, D = 10/30/50 (results/raw_rs.pkl)
+experiments/run_sensitivity.py   one-factor-at-a-time sensitivity of AN-AMO-S
+experiments/analyze.py     tables, Holm/A12/Friedman, figures, results/paper_data.json
+experiments/verify_baseline.py, verify_benchmarks.py, flowchart.py, run_cec_opfunu.py
+results/                   raw data, CSV tables, figures, paper_data.json
+paper/                     paper (docx), make_paper.js, refs.py -> refs.bib / refs.ris, Persian summary (PDF)
+docs/                      literature review file (15 Google Scholar articles)
 ```
 
 ## Reproduce
@@ -72,27 +49,29 @@ docs/                    literature review file (15 Google Scholar articles, ste
 ```bash
 pip install -r requirements.txt
 cd experiments
-python run.py 30             # writes ../results/raw.pkl
-python analyze.py            # tables + figures in ../results
-python verify_baseline.py > ../results/baseline_check.txt
-python make_doc_data.py      # optional, for the paper script
+python run.py --algs all --probs all          # ~25 min on one CPU core (resumable per problem)
+python run_sensitivity.py                      # ~5 min
+python run_rs.py                               # ~1 h (resumable)
+python analyze.py && python verify_benchmarks.py && python flowchart.py
+cd ../paper && python refs.py && node make_paper.js      # needs Node + the docx package
 ```
 
-Run the scripts from inside `experiments/` (they use relative paths).
-The saved `results/raw.pkl` already contains the results used in the paper.
+Run scripts from inside their folders (relative paths). `results/raw*.pkl` already contain the results used in the paper.
+
+## References
+
+`paper/refs.bib` (BibTeX) and `paper/refs.ris` (EndNote / Zotero / Mendeley). Entries marked `TO COMPLETE`
+could not be verified and must be completed from the publisher page.
 
 ## Limitations
 
-- AMO was implemented from the algorithm description and the baseline script, not from the original code;
-  the scalar delta, per-coordinate update and rank probability must be checked against the original paper.
-- Only classical benchmarks at one dimension and one budget; no CEC suite or engineering problems.
-- Some entries of the literature review (journal, year, authors) were incomplete and must be verified before submission.
+AMO was implemented from its description (not the original code); official CEC suites were not run; only three engineering
+problems; no 2020-2022 competitor; literature review based on titles/summaries. See the paper.
 
 ## AI assistance
 
-The code and the paper draft were developed with the help of an AI assistant (Claude, Anthropic).
-The experiments were run and the numbers verified by the author. Edit this section to match your
-course's disclosure rules.
+The code and the paper draft were developed with an AI assistant (Claude, Anthropic); experiments were run and results verified by the author.
+Edit this section to match your course rules.
 
 ## License
 
